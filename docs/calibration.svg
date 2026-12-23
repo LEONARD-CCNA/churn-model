@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 410" width="560" font-family="system-ui, sans-serif" font-size="13">
+<style>text{fill:#191c22}.q{fill:#5f6570}.g{stroke:#dfe2e8}.d{stroke:#8a919e;stroke-dasharray:5 5}.p{fill:#257de0;stroke:#fff;stroke-width:2}@media(prefers-color-scheme:dark){text{fill:#eceef2}.q{fill:#9ca3af}.g{stroke:#2c3037}.p{fill:#338ced;stroke:#0d1117}}</style>
+<line class="g" x1="62" x2="392" y1="350.0" y2="350.0"/><text class="q" x="54" y="354.0" text-anchor="end">0%</text>
+<text class="q" x="62.0" y="370" text-anchor="middle">0%</text>
+<line class="g" x1="62" x2="392" y1="243.8" y2="243.8"/><text class="q" x="54" y="247.8" text-anchor="end">10%</text>
+<text class="q" x="168.2" y="370" text-anchor="middle">10%</text>
+<line class="g" x1="62" x2="392" y1="137.7" y2="137.7"/><text class="q" x="54" y="141.7" text-anchor="end">20%</text>
+<text class="q" x="274.3" y="370" text-anchor="middle">20%</text>
+<line class="g" x1="62" x2="392" y1="31.5" y2="31.5"/><text class="q" x="54" y="35.5" text-anchor="end">30%</text>
+<text class="q" x="380.5" y="370" text-anchor="middle">30%</text>
+<line class="d" x1="62.0" y1="350.0" x2="392.0" y2="20.0"/>
+<circle class="p" cx="75.6" cy="333.4" r="6"><title>said 1.3%, happened 1.6%, 1280 rows</title></circle>
+<circle class="p" cx="80.8" cy="330.9" r="6"><title>said 1.8%, happened 1.8%, 1280 rows</title></circle>
+<circle class="p" cx="87.2" cy="321.0" r="6"><title>said 2.4%, happened 2.7%, 1280 rows</title></circle>
+<circle class="p" cx="97.6" cy="313.5" r="6"><title>said 3.4%, happened 3.4%, 1280 rows</title></circle>
+<circle class="p" cx="110.6" cy="293.6" r="6"><title>said 4.6%, happened 5.3%, 1279 rows</title></circle>
+<circle class="p" cx="125.4" cy="295.2" r="6"><title>said 6.0%, happened 5.2%, 1279 rows</title></circle>
+<circle class="p" cx="143.5" cy="257.9" r="6"><title>said 7.7%, happened 8.7%, 1279 rows</title></circle>
+<circle class="p" cx="167.6" cy="234.6" r="6"><title>said 9.9%, happened 10.9%, 1279 rows</title></circle>
+<circle class="p" cx="210.8" cy="200.6" r="6"><title>said 14.0%, happened 14.1%, 1279 rows</title></circle>
+<circle class="p" cx="367.6" cy="100.1" r="6"><title>said 28.8%, happened 23.5%, 1279 rows</title></circle>
+<text x="227.0" y="394" text-anchor="middle">the model said</text>
+<text transform="translate(14 185.0) rotate(-90)" text-anchor="middle">really left</text>
+<text class="q" x="406" y="34">Each dot is a tenth of the</text>
+<text class="q" x="406" y="52">customers, from the safest</text>
+<text class="q" x="406" y="70">to the riskiest.</text>
+<text class="q" x="406" y="106">On the dashed line the</text>
+<text class="q" x="406" y="124">model is exactly right.</text>
+</svg>

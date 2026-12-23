@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "churn-model"
+version = "1.0.0"
+description = "Predicts which customers are about to leave, says why, and serves it over HTTP"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2", "scikit-learn>=1.6", "fastapi>=0.115", "uvicorn>=0.32"]
+
+[project.scripts]
+churn = "churn.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9", "httpx>=0.28", "ruff>=0.14", "mypy>=1.19"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003", "B008"]
+
+[tool.mypy]
+strict = true
+packages = ["churn"]
+ignore_missing_imports = true
+warn_return_any = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["churn"]
